@@ -19,7 +19,7 @@ Technical Product Owner & AI Engineer in Istanbul. I led a five-person team thro
 | [**`agent-evals`**](https://github.com/oguzhanozfe/agent-evals) | Python · CI | Repeated-trial harness for tool-calling LLM agents; exposes flaky behavior and fails CI on regressions | [Live report](https://oguzhanozfe.github.io/agent-evals/) · 93% `pass^3` across 15 recorded scenarios (1 flaky) |
 | [**`mcp-firewall`**](https://github.com/oguzhanozfe/mcp-firewall) | Python · Security | Stdio policy proxy for MCP: tool/arg allowlists, rate limits, secret redaction, audit logs & prompt-injection guard | [Proxy demo](https://oguzhanozfe.github.io/mcp-firewall/) · regex lane `0.90` precision / `0.66` recall on 160 held-out items |
 | [**`forge-ecs-sim`**](https://github.com/oguzhanozfe/forge-ecs-sim) | **Rust** · Canvas | Zero-dependency archetype ECS (`#![forbid(unsafe_code)]`), flat CSR spatial hash, bit-exact determinism & rollback netcode | [Live demo](https://oguzhanozfe.github.io/forge-ecs-sim/) · **25,000 entities in 5.08 ms** (3.3× 60 FPS headroom, single-thread release) |
-| [**`aegis-llm-gateway`**](https://github.com/oguzhanozfe/aegis-llm-gateway) | **Go** · Prometheus | Zero-dependency LLM router: weighted/hedged routing, circuit breakers, token-bucket limiter, Luhn PII redaction & SSE proxy | `go test -race` 0 races · **41.9 ns** breaker, **67.0 ns** limiter, **114.6 ns** cache hit · `P=1.00 / R=0.85` injection block |
+| [**`aegis-llm-gateway`**](https://github.com/oguzhanozfe/aegis-llm-gateway) | **Go** · Prometheus | Zero-dependency LLM router: weighted/hedged routing, circuit breakers, token-bucket limiter, Luhn PII redaction & SSE proxy | `go test -race` 0 races · **41.9 ns** breaker, **67.0 ns** limiter, **114.6 ns** cache hit · `P=1.00 / R=0.85` injection block (40 fixtures: 20 attack, 20 benign) |
 | [**`multi-engine-showcase`**](https://github.com/oguzhanozfe/multi-engine-showcase) | **TS / Three.js** · Unity C# · UE5 C++20 · Godot 4 | Identical deterministic tactical squad steering + 5-state FSM + telemetry replay implemented across 4 engines | [Live 3D sandbox](https://oguzhanozfe.github.io/multi-engine-showcase/) · Unity `dotnet test` 8/8 · clean Vite/TS build |
 | [**`fm-career-mcp`**](https://github.com/oguzhanozfe/fm-career-mcp) | **Go** · MCP | Local Football Manager MCP server for scouting, tactics, staff & opt-in FM27 edits | **132 binary downloads** (`v0.8.0` GitHub release) |
 
@@ -38,9 +38,9 @@ Technical Product Owner & AI Engineer in Istanbul. I led a five-person team thro
 
 | Repository | Ecosystem | Pull Request | Impact |
 | --- | --- | --- | --- |
-| **`rehan-remade/universal-modder`** (10.4K★) | Python · Game Dev / AI | [PR #596](https://github.com/rehan-remade/universal-modder/pull/596) | Fixed `um fal sprite` HTTP 422 on `openai/gpt-image-2` transparency by routing through `rmbg` cutout (Fixes #593; 268 tests passing) |
-| **`awslabs/cli-agent-orchestrator`** (2.1K★) | Python · AI Agents | [PR #2243](https://github.com/awslabs/cli-agent-orchestrator/pull/2243) | Added strict session existence & post-close verification in `HerdrBackend` (part of #2241; ruff, black, mypy, regression tests passing) |
-| **`ekristen/aws-nuke`** (1.4K★) | Go · DevOps CLI | [PR #1105](https://github.com/ekristen/aws-nuke/pull/1105) | Preserved user-facing run output under `--log-level warn/error` across standard/kv/json formats (Fixes #623; tests & vet passing) |
+| **`rehan-remade/universal-modder`** (10.4K★) | Python · Game Dev / AI | [PR #596](https://github.com/rehan-remade/universal-modder/pull/596) (Open) | Routes `um fal sprite` on `openai/gpt-image-2` through `rmbg` cutout to avoid HTTP 422 (Fixes #593; 268 tests passing) |
+| **`awslabs/cli-agent-orchestrator`** (2.1K★) | Python · AI Agents | [PR #2243](https://github.com/awslabs/cli-agent-orchestrator/pull/2243) (Open) | Proposes strict session existence & post-close verification in `HerdrBackend` (part of #2241; ruff, black, mypy, regression tests passing) |
+| **`ekristen/aws-nuke`** (1.4K★) | Go · DevOps CLI | [PR #1105](https://github.com/ekristen/aws-nuke/pull/1105) (Open) | Preserves user-facing run output under `--log-level warn/error` across standard/kv/json formats (Fixes #623; tests & vet passing) |
 
 ---
 
