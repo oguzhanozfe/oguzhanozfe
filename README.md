@@ -38,8 +38,12 @@ Technical Product Owner & AI Engineer in Istanbul. I led a five-person team thro
 
 | Repository | Ecosystem | Pull Request | Impact |
 | --- | --- | --- | --- |
+| **`gin-gonic/gin`** (89.9K★) | Go · Web Framework | [PR #5125](https://github.com/gin-gonic/gin/pull/5125) (Open) | Defers unused `Allow` slice on 404s with `HandleMethodNotAllowed` (`96.3 ns / 48 B / 1 alloc` → **`82.8 ns / 0 B / 0 alloc`**; Fixes #5123) |
+| **`iced-rs/iced`** (32.4K★) | Rust · WGPU Graphics | [PR #3608](https://github.com/iced-rs/iced/pull/3608) (Open) | Snaps quad edges before shadow expansion in `solid.wgsl` & `gradient.wgsl` with GPU-rendered regression test (Fixes #3555) |
+| **`rs/zerolog`** (12.6K★) | Go · Structured Logging | [PR #909](https://github.com/rs/zerolog/pull/909) (Open) | Fast-paths plain ASCII runs after JSON escapes (**−69%** `EncodingFirst`, **−32%** `EncodingMiddle`, `0 alloc`; Fixes #907) |
 | **`rehan-remade/universal-modder`** (10.4K★) | Python · Game Dev / AI | [PR #596](https://github.com/rehan-remade/universal-modder/pull/596) (Open) | Routes `um fal sprite` on `openai/gpt-image-2` through `rmbg` cutout to avoid HTTP 422 (Fixes #593; 268 tests passing) |
-| **`awslabs/cli-agent-orchestrator`** (2.1K★) | Python · AI Agents | [PR #2243](https://github.com/awslabs/cli-agent-orchestrator/pull/2243) (Open) | Proposes strict session existence & post-close verification in `HerdrBackend` (part of #2241; ruff, black, mypy, regression tests passing) |
+| **`rust-windowing/winit`** (6.4K★) | Rust · Windowing / Win32 | [PR #4983](https://github.com/rust-windowing/winit/pull/4983) (Open) | Handles `CoInitializeEx` failures and wraps taskbar COM pointers in RAII guards with drop-order guarantee (Fixes #4936) |
+| **`awslabs/cli-agent-orchestrator`** (2.1K★) | Python · AI Agents | [PR #2243](https://github.com/awslabs/cli-agent-orchestrator/pull/2243) (Open) | Adds strict session & post-close verification in `HerdrBackend`; all 4 review findings addressed (part of #2241; 17/17 tests passing) |
 | **`ekristen/aws-nuke`** (1.4K★) | Go · DevOps CLI | [PR #1105](https://github.com/ekristen/aws-nuke/pull/1105) (Open) | Preserves user-facing run output under `--log-level warn/error` across standard/kv/json formats (Fixes #623; tests & vet passing) |
 
 ---
